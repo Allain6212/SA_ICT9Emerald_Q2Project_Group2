@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>OBMC Home Page</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<link href="home.css" rel="stylesheet">
+</head>
+<body>
+
+
+<nav class="navbar navbar-expand-sm custom-navbar">
+<div class="container-fluid">
+  <a class="navbar-brand" href="index.html"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6RkCxRucLc3lfD4E0De4iXltCnIG1Lt_ekWa5ykjUGw&s=10" alt="logo" height="60px"></a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+
+  <div class="collapse navbar-collapse" id="mynavbar">
+    <ul class="navbar-nav me-auto">
+      <li class="nav-item">
+        <a class="nav-link" href="index.html" target="_self">Home</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="about.html" target="_self" >About Us</a>
+         <li class="nav-item">
+      </li>
+        <a class="nav-link" href="courses.html" target="_self" >Courses</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="campuses.html" target="_self" >Campuses</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="life.html" target="_self" >Student Life</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="news.html" target="_self" >Community News</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="enroll.html" target="_self" >Enroll</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="contact.html" target="_self" >Contact Us</a>
+      </li>
+    </ul>
+    <form class="d-flex">
+      <input class="form-control me-2" type="text" placeholder="Search">
+      <button class="btn btn-custom" type="button">Search</button>
+    </form>
+  </div>
+</div>
+</nav>
+
+
+<section class="hero">
+ <div class="container hero-inner">
+   <div class="hero-copy">
+   <video autoplay muted loop id="myVideo">
+     <source src="OB.mov" type="video/mp4">
+   </video>
+   <div class="content">
+ <p class="hero-eyebrow">WELCOME TO OBMC.</p>
+     <h1 class="hero-title">Seipsum Facit Persona</h1>
+ <p class="hero-paragraph">We are a progressive pre-k to 12 co-educational school, offering a viable alternative to international schools. <br>
+ <br>
+At OBMC, we blend tradition and innovation to prepare a child for life.
+</p>
+<button id="myBtn" onclick="myFunction()">Pause</button>
+</div>
+   </div>
+ </div>
+</section>
+
+
+
+
+<script>
+
+
+var video = document.getElementById("myVideo");
+
+
+
+
+var btn = document.getElementById("myBtn");
+
+
+
+
+function myFunction() {
+ if (video.paused) {
+   video.play();
+   btn.innerHTML = "Pause";
+ } else {
+   video.pause();
+   btn.innerHTML = "Play";
+ }
+}
+</script>
+
+
+
+
+<h1 style="color: #17385b;" class="text-center mt-5">Our Programs</h1>
+
+
+
+
+
+
+ <section class="container programs-section">
+   <div class="row g-4">
+     <div class="col-12 col-md-4">
+       <div class="card program-card">
+         <h3 class="program-title">Casa</h3>
+         <div class="program-image-frame">
+           <img
+             src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN97q2yV31GREDOP4sEpo02NIUmU-v55Q2-uhtzFCLgKtBt3dKxLp-ydtQ&s=10" alt="Casa student"  class="program-image">
+         
+        
+         </div>
+         <p class="program-description">
+           Casa is designed for children aged 3 to 6. It focuses on early
+           childhood education and development in a nurturing environment.
+         </p>
+         <a href="courses.html" class="btn btn-primary program-button">Learn More</a>
+       </div>
+     </div>
+
+
+
+
+
+
+
+
+     <div class="col-12 col-md-4">
+       <div class="card program-card">
+         <h3 class="program-title">Grade 1–6</h3>
+         <div class="program-image-frame">
+           <img
+             src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/053bbc8c-f68a-4a6f-ac1e-73adfc595e01/HOME+1+-+RAF08085.jpg" alt="Grade 1–6 student" class="program-image">
+         
+        
+         </div>
+         <p class="program-description">
+           Grade 1–6 is designed for children aged 6 to 12. It focuses on building foundational knowledge and skills across various subjects.
+         </p>
+         <a href="courses.html" class="btn btn-primary program-button">Learn More</a>
+       </div>
+     </div>
+<div class="col-12 col-md-4">
+       <div class="card program-card">
+         <h3 class="program-title">Grade 7–12</h3>
+         <div class="program-image-frame">
+           <img
+             src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9MZ_CWBCmD8wXG7BKGn_evBBvqvI9jV26MtcUJ20rtA&s=10" alt="Grade 7–12 student" class="program-image">
+         
+        
+         </div>
+         <p class="program-description">
+           Grade 7–12 is designed for students aged 13 to 18. It focuses on preparing them for higher education and future careers.
+         </p>
+         <a href="courses.html" class="btn btn-primary program-button">Learn More</a>
+       </div>
+     </div>
+ </section>
+
+
+
+
+
+
+<h1 style="color: #17385b;" class="text-center mt-5">Campuses</h1>
+
+
+
+
+
+
+ <section class="container programs-section">
+   <div class="row justify-content-center g-4">
+     <div class="col-12 col-md-4">
+       <div class="card program-card">
+         <h3 class="program-title">Angeles</h3>
+         <div class="program-image-frame">
+           <img
+             src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/51bf9a1b-c4fc-42b1-abe6-945af52780da/OBMC+MONTESSORI+AN+1+-+AY+2026+FA.jpg" alt="Angeles campus"  class="program-image">
+         
+        
+         </div>
+         <p class="program-description">
+           The Angeles campus opened in 1975 and is one of OBMC's oldest branches. It gives Pampanga families a warm, lively Montessori setting.
+         </p>
+         <a href="campuses.html" class="btn btn-primary program-button">See Campus</a>
+       </div>
+     </div>
+
+
+
+
+
+
+
+
+     <div class="col-12 col-md-4">
+       <div class="card program-card">
+         <h3 class="program-title">Fairview</h3>
+         <div class="program-image-frame">
+           <img
+             src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/9804865a-f6de-47d0-b463-c569491b9621/OBMC+MONTESSORI+FV+1+-+AY+2026+FA.jpg" alt="Fairview campus" class="program-image">
+         
+        
+         </div>
+         <p class="program-description">
+           The Fairview campus serves northern Quezon City from preschool through senior high. Sustainability is a big part of it, with a 99-kWp solar panel system on its roof.
+         </p>
+         <a href="campuses.html" class="btn btn-primary program-button">See Campus</a>
+       </div>
+     </div>
+    <div class="col-12 col-md-4">
+       <div class="card program-card">
+         <h3 class="program-title">Greenhills</h3>
+         <div class="program-image-frame">
+           <img
+             src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/affba656-d015-4b96-a8ba-3ef5bbbc2c39/OBMC+MONTESSORI+GH+-+AY+2026+FA.jpg" alt="Greenhills campus" class="program-image">
+         
+        
+         </div>
+         <p class="program-description">
+           The Greenhills campus in San Juan is OBMC's main campus and headquarters, and it has been there since 1976.
+         </p>
+         <a href="campuses.html" class="btn btn-primary program-button">See Campus</a>
+       </div>
+     </div>
+     <section class="container programs-section">
+   <div class="row g-4">
+     <div class="col-12 col-md-4">
+       <div class="card program-card">
+         <h3 class="program-title">Las Piñas</h3>
+         <div class="program-image-frame">
+           <img
+             src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4uzui9sgANuLREuZ8P63nbjjuPM81ue5CByMmO0WO7w&s=10" alt="Las Piñas campus"  class="program-image">
+         
+        
+         </div>
+         <p class="program-description">
+          The Las Piñas campus is in B.F. Homes. It honors the city as the home of the Sarao jeepney and the Bamboo Organ, and it's an easy Pre-K to 12 choice for families in the south.
+         </p>
+         <a href="campuses.html" class="btn btn-primary program-button">See Campus</a>
+       </div>
+     </div>
+
+
+
+
+
+
+
+
+     <div class="col-12 col-md-4">
+       <div class="card program-card">
+         <h3 class="program-title">Sta Ana </h3>
+         <div class="program-image-frame">
+           <img
+             src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXReEKzNqYgoGJ1hpYeh2TUGdB7Qyq_6vgcXskGJsHIHTQTFxiso6ICY--&s=10" alt="Sta Ana campus" class="program-image">
+         
+        
+         </div>
+         <p class="program-description">
+           The Sta. Ana campus is in Manila's heritage district, where OBMC first set up in 1972. It's known for strong academics, community work, and a love of local culture.
+         </p>
+         <a href="campuses.html" class="btn btn-primary program-button">See Campus</a>
+       </div>
+     </div>
+ </section>
+
+
+
+
+</body>
+</html>
+
+
+
+
+<footer class="text-center text-light py-3 mt-5" style="background-color: #194d85">
+ &copy; 2026 | Home Page | 9-Emerald
+</footer>

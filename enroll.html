@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OBMC Enrollment Form</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+
+<style>
+.navbar {
+    background-color: #194d85;
+}
+
+.navbar-brand img {
+    height: 50px;
+    width: auto;
+    border-radius: 25%;
+}
+
+.nav-link {
+    color: #ffffff;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #f9d961;
+}
+
+.navbar-toggler {
+    border-color: white;
+}
+
+.navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+
+
+.btn-custom {
+   background-color: #f9d961;
+   color: #000000;
+}
+
+
+
+
+.btn-custom:hover {
+   background-color: #f9df80;
+}
+
+
+
+
+.btn-custom:active {
+   background-color: #f9d961 !important;
+   color: #000000 !important;
+   transform: scale(0.9);
+}
+
+
+
+body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-image: url('Project_OBMC_Website_Background.png');
+}
+
+
+#hero {
+    background-color: #ffffff;
+    font-size: 22px;
+}
+
+
+.card {
+    color: #2c2c2c;
+    border-radius: 20px;
+    border-color: #194d85;
+    border-width: 2px;
+    background-color: #ffffff;
+    font-weight: bold;
+    font-size: larger;
+}
+
+
+h1 {
+    font-weight: bolder;
+    font-size: 60px;
+    color: #c9366d;
+    padding: 15px;
+}
+
+
+h2 {
+    font-weight: bolder;
+    color: #c9366d;
+}
+
+
+span {
+    font-size: 25px;
+}
+
+
+.form-control,
+.form-select {
+    border: 1px solid;  
+    border-radius: 20px;            
+    padding: 10px 15px;                
+    transition: all 0.2s ease;
+}
+
+
+.enrollment-box {
+    max-width: 900px;
+    margin: 50px auto;
+}
+
+
+.step-btn {
+    background-color: #194d85;
+    color: white;
+    padding: 15px;
+    font-weight: bold;
+}
+
+
+.step-btn:hover{
+    background-color: #2a5d93;
+    color: white;
+}
+
+
+.btn-custom-upload {
+    background-color: #f9d961;
+    color: white;
+}
+
+
+.btn-custom-upload:hover {
+    background-color: #f9df80;
+    color: white;
+}
+
+
+.btn-custom-upload:active {
+    background-color: #f9d961 !important;
+    color: white !important;
+    transform: scale(0.95);
+}
+
+
+.btn-custom-submit {
+    background-color: #26a373;
+    color: white;
+}
+
+
+.btn-custom-submit:disabled {
+    background-color: #26a373;
+    color: white;
+}
+
+
+.btn-custom-submit:hover {
+    background-color: #26a373;
+    color: white;
+    font-weight: bolder;
+}
+
+
+</style>
+
+
+<body>
+
+<nav class="navbar navbar-expand-sm custom-navbar">
+<div class="container-fluid">
+  <a class="navbar-brand" href="index.html"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6RkCxRucLc3lfD4E0De4iXltCnIG1Lt_ekWa5ykjUGw&s=10" alt="logo" height="60px"></a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+
+
+
+  <div class="collapse navbar-collapse" id="mynavbar">
+    <ul class="navbar-nav me-auto">
+      <li class="nav-item">
+        <a class="nav-link" href="index.html" target="_self">Home</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="about.html" target="_self" >About Us</a>
+         <li class="nav-item">
+      </li>
+        <a class="nav-link" href="courses.html" target="_self" >Courses</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="campuses.html" target="_self" >Campuses</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="life.html" target="_self" >Student Life</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="news.html" target="_self" >Community News</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="enroll.html" target="_self" >Enroll</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="contact.html" target="_self" >Contact Us</a>
+      </li>
+    </ul>
+    <form class="d-flex">
+      <input class="form-control me-2" type="text" placeholder="Search">
+      <button class="btn btn-custom" type="button">Search</button>
+    </form>
+  </div>
+</div>
+</nav>
+
+<div id="hero" class="border p-5 mb-5 shadow text-center">
+    <h1>Online Enrollment</h1>
+    <br>
+    <p>OB Montessori is open to help the parent and child through the admissions and enrollment process.</p>
+    <p>Enrollment will be through this online application form. Kindly follow these steps.</p>
+</div>
+
+
+<div class="container registration-container">
+<form action="success.html" method="GET">
+<div class="d-grid gap-4">
+
+
+<div class="card border-0 shadow">
+    <button type="button" class="btn step-btn d-flex justify-content-between align-items-center" data-bs-toggle="collapse" data-bs-target="#studentINFO">
+        <span>1. Fill Out Student's Information</span>
+        <i class="bi bi-chevron-down"></i>
+    </button>
+    <div id="studentINFO" class="collapse show">
+        <div class="card-body p-4">
+            <div class="mb-3 mt-3">
+                <div class="row">
+                    <div class="col">
+                        <label for="fname" class="form-label">First Name:</label>
+                        <input type="text" required class="form-control" placeholder="Enter" name="studentfname">
+                    </div>
+                    <div class="col">
+                        <label for="lname" class="form-label">Surname:</label>
+                        <input type="text" required class="form-control" placeholder="Enter" name="studentlname">
+                    </div>
+                    </div>
+                    <br>
+                    <div class="mb-3 mt-3">
+                        <label for="grlvl" class="form-label">Incoming Grade Level:</label>
+                        <select required class="form-select custom-list" id="sel1" name="sellist1">
+                            <option value="" selected disabled hidden>Select</option>
+                            <option value="1">Junior Casa</option>
+                            <option value="2">Junior Advanced Casa</option>
+                            <option value="3">Advanced Casa</option>
+                            <option value="4">Grade 1</option>
+                            <option value="5">Grade 2</option>
+                            <option value="6">Grade 3</option>
+                            <option value="7">Grade 4</option>
+                            <option value="8">Grade 5</option>
+                            <option value="9">Grade 6</option>
+                            <option value="10">Grade 7</option>
+                            <option value="11">Grade 8</option>
+                            <option value="12">Grade 9</option>
+                            <option value="13">Grade 10</option>
+                            <option value="14">Grade 11</option>
+                            <option value="15">Grade 12</option>
+                        </select>
+                    </div>
+                    <br>
+                    <div class="row">
+                    <div class="col">
+                        <label for="birthDate" class="form-label">Birth Date</label>
+                        <input type="date" class="form-control" id="studentbirthDate" required />
+                    </div>
+                    <div class="col">
+                        <label for="gender" class="form-label">Gender:</label>
+                        <input type="text" required class="form-control" placeholder="Male or Female" name="gender">
+                    </div>
+                    </div>
+                    <br>
+                    <div class="row">
+                    <div class="col">
+                        <label for="birthplace" class="form-label">Place of Birth:</label>
+                        <input type="text" required class="form-control" placeholder="Enter" name="birthplace">
+                    </div>
+                    <div class="col">
+                        <label for="religion" class="form-label">Religious Affiliation:</label>
+                        <input type="text" required class="form-control" placeholder="Enter" name="religion">
+                    </div>
+                    </div>
+                    <br>
+                    <div class="row">
+                    <div class="col">
+                        <label for="address" class="form-label">Current Address:</label>
+                        <input type="text" required class="form-control" placeholder="Enter" name="address">
+                    </div>
+                    <div class="col">
+                        <label for="barangay" class="form-label">Current Barangay:</label>
+                        <input type="text" required class="form-control" placeholder="Enter" name="barangay">
+                    </div>
+                    <div class="col">
+                        <label for="city" class="form-label">Current City:</label>
+                        <input type="text" required class="form-control" placeholder="Enter" name="city">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="card border-0 shadow">
+    <button type="button" class="btn step-btn d-flex justify-content-between align-items-center" data-bs-toggle="collapse" data-bs-target="#parentINFO">
+        <span>2. Fill Out Parent's Information</span>
+        <i class="bi bi-chevron-down"></i>
+    </button>
+    <div id="parentINFO" class="collapse show">
+        <div class="card-body p-4">
+            <div class="mb-3 mt-3">
+                    <h2>Mother's Information</h2>
+                    <div class="row">
+                    <div class="col">
+                        <label for="fname" class="form-label">First Name:</label>
+                        <input type="text" required class="form-control" placeholder="Enter" name="motherfname">
+                    </div>
+                    <div class="col">
+                        <label for="lname" class="form-label">Surname:</label>
+                        <input type="text" required class="form-control" placeholder="Enter" name="motherlname">
+                    </div>
+                    </div>
+                    <br>
+                    <div class="row">
+                    <div class="col">
+                        <label for="birthDate" class="form-label">Birth Date</label>
+                        <input type="date" class="form-control" id="motherbirthDate" required />
+                    </div>
+                    <div class="col">
+                        <label for="gender" class="form-label">Gender:</label>
+                        <input type="text" required class="form-control" placeholder="Male or Female" name="gender">
+                    </div>
+                    </div>
+                    <br>
+                    <div class="row">
+                    <div class="col">
+                        <label for="birthplace" class="form-label">Place of Birth:</label>
+                        <input type="text" required class="form-control" placeholder="Enter" name="birthplace">
+                    </div>
+                    <div class="col">
+                        <label for="religion" class="form-label">Religious Affiliation:</label>
+                        <input type="text" required class="form-control" placeholder="Enter" name="religion">
+                    </div>
+                    </div>
+                    <br>
+                    <div class="row">
+                    <div class="col">
+                        <label for="address" class="form-label">Current Address:</label>
+                        <input type="text" required class="form-control" placeholder="Enter" name="address">
+                    </div>
+                    <div class="col">
+                        <label for="barangay" class="form-label">Current Barangay:</label>
+                        <input type="text" required class="form-control" placeholder="Enter" name="barangay">
+                    </div>
+                    <div class="col">
+                        <label for="city" class="form-label">Current City:</label>
+                        <input type="text" required class="form-control" placeholder="Enter" name="city">
+                    </div>
+                    </div>
+            </div>
+            <br>
+            <div class="mb-3 mt-3">
+                    <h2>Father's Information</h2>
+                    <div class="row">
+                    <div class="col">
+                        <label for="fname" class="form-label">First Name:</label>
+                        <input type="text" required class="form-control" placeholder="Enter" name="fatherfname">
+                    </div>
+                    <div class="col">
+                        <label for="lname" class="form-label">Surname:</label>
+                        <input type="text" required class="form-control" placeholder="Enter" name="fatherlname">
+                    </div>
+                    </div>
+                    <br>
+                    <div class="row">
+                    <div class="col">
+                        <label for="birthDate" class="form-label">Birth Date</label>
+                        <input type="date" class="form-control" id="fatherbirthDate" required />
+                    </div>
+                    <div class="col">
+                        <label for="gender" class="form-label">Gender:</label>
+                        <input type="text" required class="form-control" placeholder="Male or Female" name="gender">
+                    </div>
+                    </div>
+                    <br>
+                    <div class="row">
+                    <div class="col">
+                        <label for="birthplace" class="form-label">Place of Birth:</label>
+                        <input type="text" required class="form-control" placeholder="Enter" name="birthplace">
+                    </div>
+                    <div class="col">
+                        <label for="religion" class="form-label">Religious Affiliation:</label>
+                        <input type="text" required class="form-control" placeholder="Enter" name="religion">
+                    </div>
+                    </div>
+                    <br>
+                    <div class="row">
+                    <div class="col">
+                        <label for="address" class="form-label">Current Address:</label>
+                        <input type="text" required class="form-control" placeholder="Enter" name="address">
+                    </div>
+                    <div class="col">
+                        <label for="barangay" class="form-label">Current Barangay:</label>
+                        <input type="text" required class="form-control" placeholder="Enter" name="barangay">
+                    </div>
+                    <div class="col">
+                        <label for="city" class="form-label">Current City:</label>
+                        <input type="text" required class="form-control" placeholder="Enter" name="city">
+                    </div>
+                   </div>
+           
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="card border-0 shadow">
+    <button type="button" class="btn step-btn d-flex justify-content-between align-items-center" data-bs-toggle="collapse" data-bs-target="#governmentDOCS">
+        <span>3. Government Documents and Issued IDs</span>
+        <i class="bi bi-chevron-down"></i>
+    </button>
+    <div id="governmentDOCS" class="collapse show">
+        <div class="card-body p-4">
+            <div class="mb-3 mt-3">
+                <div class="row">
+                    <div class="col">
+                            <div class="d-flex align-items-center gap-3">
+                            <label for="doctorcert" class="form-label">Student's Birth Certificate:</label>
+                            <input type="file" required id="doctorCert" style="opacity: 0; position: absolute; width: 0; height: 0;" onchange="document.getElementById('certNAME').textContent = this.files[0] ? this.files[0].name : 'Upload'">
+                            <label for="doctorCert" id="certBtn" class="btn btn-custom-upload px-4">
+                                <i class="bi bi-cloud-arrow-up-fill me-1"></i> <span id="certNAME">Upload</span>
+                            </label>
+                            </div>
+                    </div>
+
+
+                    <div class="col">
+                            <div class="d-flex align-items-center gap-3">
+                            <label for="passport" class="form-label">Student's Passport:</label>
+                            <input type="file" required id="passport" style="opacity: 0; position: absolute; width: 0; height: 0;" onchange="document.getElementById('passportNAME').textContent = this.files[0] ? this.files[0].name : 'Upload'">
+                            <label for="passport" id="passportBtn" class="btn btn-custom-upload px-4">
+                                <i class="bi bi-cloud-arrow-up-fill me-1"></i> <span id="passportNAME">Upload</span>
+                            </label>
+                            </div>
+                    </div>
+
+
+                    </div>
+
+
+                    <br>
+                    <div class="row">
+                    <div class="col">
+                        <label for="address" class="form-label">Learner Reference Number:</label>
+                        <input type="text" required class="form-control" placeholder="Enter" name="LRN">
+                    </div>
+                    <div class="col">
+                        <label for="barangay" class="form-label">Educating Service Contracting ID:</label>
+                        <input type="text" required class="form-control" placeholder="Enter" name="ESC">
+                    </div>
+                    <div class="col">
+                        <label for="city" class="form-label">Qualified Voucher ID:</label>
+                        <input type="text" required class="form-control" placeholder="Enter" name="QV">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="card border-0 shadow">
+    <button type="button" class="btn step-btn d-flex justify-content-between align-items-center" data-bs-toggle="collapse" data-bs-target="#otherINFO">
+        <span>4. Other Required Information</span>
+        <i class="bi bi-chevron-down"></i>
+    </button>
+    <div id="otherINFO" class="collapse show">
+        <div class="card-body p-4">
+            <div class="mb-3 mt-3">
+                <div class="mb-3 mt-3">
+                        <label for="campus" class="form-label">Which campus will your child enroll in?:</label>
+                        <select required class="form-select custom-list" id="sel2" name="sellist2">
+                            <option value="" selected disabled hidden>Select</option>
+                            <option value="1">Angeles</option>
+                            <option value="2">Fairview</option>
+                            <option value="3">Greenhills</option>
+                            <option value="4">Las Pinas</option>
+                            <option value="5">Sta Ana</option>
+                        </select>
+                </div>
+                <h2 class="mb-3">Contact Details</h2>
+                    <div class="row">
+                        <div class="col">
+                            <label for="email" class="form-label">Email Address</label>
+                            <input type="email" class="form-control" id="email" placeholder="name@gmail.com" required />
+                        </div>
+                        <div class="col">
+                            <label for="contactNumber" class="form-label">Contact Number</label>
+                            <input type="tel" class="form-control" id="contactNumber" placeholder="Enter" required />
+                        </div>
+                    </div>
+                <div class="mb-3 mt-3">
+                    <label for="message" class="form-label">Any inquiries?:</label>
+                    <textarea id="message" class="form-control" name="message" rows="4" cols="50" placeholder="Enter"></textarea>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<br>
+<div class="card border-0 shadow-sm p-4 mt-4 d-flex flex-sm-row justify-content-between align-items-center gap-3">
+    <div class="form-check mb-0">
+        <input class="form-check-input" type="checkbox" id="check1" name="option1" value="something" onchange="document.getElementById('smbtbtn').disabled = !this.checked;">
+        <label class="form-check-label fw-medium" for="check1">I confirm that all information provided is accurate.</label>
+    </div>
+    <button type="submit" class="btn btn-custom-submit btn-lg px-5" id="smbtbtn" disabled>Submit</button>
+</div>
+</div>
+</form>
+</div>
+
+
+<footer class="text-center text-light py-3 mt-5" style="background-color: #194d85">
+  &copy; 2026 | Enrollment Page | 9-Emerald
+</footer>
+</body>
+</html>
